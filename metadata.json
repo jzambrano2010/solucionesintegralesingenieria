@@ -1,0 +1,8 @@
+{
+  "name": "Ing. Julio Zambrano — Soluciones de Ingeniería",
+  "description": "Sitio personal y galería de proyectos del Ing. Julio Zambrano (Ingeniero Civil y Especialista Ambiental · MP 4097). Obras industriales, fundaciones eólicas, consultoría técnica y aplicaciones profesionales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
